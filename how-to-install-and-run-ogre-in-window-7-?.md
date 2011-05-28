@@ -1,0 +1,1 @@
+i want to know how to install and run ogre in window 7 ?
