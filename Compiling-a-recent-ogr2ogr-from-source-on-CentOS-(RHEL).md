@@ -18,9 +18,9 @@ make install
 ```
 ### Build latest gdal
 ```sh
-wget http://download.osgeo.org/gdal/gdal-1.7.2.tar.gz
-tar -zvxf gdal-1.7.2.tar.gz
-cd gdal-1.7.2
+wget http://download.osgeo.org/gdal/2.3.0/gdal-2.3.0.tar.gz
+tar -zvxf gdal-2.3.0.tar.gz
+cd gdal-2.3.0
 ./configure --with-static-proj4=/usr/local/lib --with-threads --with-libtiff=internal --with-geotiff=internal --with-jpeg=internal --with-gif=internal --with-png=internal --with-libz=internal
 make
 make install
