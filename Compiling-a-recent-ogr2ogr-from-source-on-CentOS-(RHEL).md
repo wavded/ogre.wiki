@@ -9,9 +9,9 @@ yum install libtiff
 ```
 ### Build latest proj4
 ```sh
-wget http://download.osgeo.org/proj/proj-4.7.0.tar.gz
-tar -zvxf proj-4.7.0.tar.gz
-cd proj-4.7.0
+wget https://download.osgeo.org/proj/proj-5.1.0.tar.gz
+tar -zvxf proj-5.1.0.tar.gz
+cd proj-5.1.0
 ./configure
 make
 make install
