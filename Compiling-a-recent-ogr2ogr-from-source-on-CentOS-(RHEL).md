@@ -16,6 +16,7 @@ cd proj-5.1.0
 make
 make install
 ```
+
 ### Build latest gdal
 ```sh
 wget http://download.osgeo.org/gdal/2.3.0/gdal-2.3.0.tar.gz
