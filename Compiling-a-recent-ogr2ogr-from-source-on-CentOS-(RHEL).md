@@ -6,6 +6,7 @@ yum install gcc-c++
 yum install gcc
 yum install libpng
 yum install libtiff
+yum install SFCGAL-devel
 ```
 ### Build latest proj4
 ```sh
