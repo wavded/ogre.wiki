@@ -5,6 +5,7 @@ Clone github repo https://github.com/wavded/ogre.git
 **Step 2.**
 
 Create Dockerfile at root level and place the following code.
+
 `FROM osgeo/gdal`
 `USER root`
 `WORKDIR ./`
