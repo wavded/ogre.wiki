@@ -7,15 +7,25 @@ Clone github repo https://github.com/wavded/ogre.git
 Create Dockerfile at root level and place the following code.
 
 `FROM osgeo/gdal`
+
 `USER root`
+
 `WORKDIR ./`
+
 `COPY ./package.json /home/app/package.json`
+
 `RUN apt-get update`
+
 `RUN apt-get -y install curl gnupg`
+
 `RUN curl -sL https://deb.nodesource.com/setup_11.x  | bash -`
+
 `RUN apt-get -y install nodejs`
+
 `RUN npm install -g ogre`
+
 `EXPOSE 3000`
+
 `CMD ogre`
 
 **Step 3.**
