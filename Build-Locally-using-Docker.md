@@ -18,7 +18,7 @@ Create Dockerfile at root level and place the following code.
 
 `RUN apt-get -y install curl gnupg`
 
-`RUN curl -sL https://deb.nodesource.com/setup_11.x  | bash -`
+`RUN curl -sL https://deb.nodesource.com/setup_12.x  | bash -`
 
 `RUN apt-get -y install nodejs`
 
